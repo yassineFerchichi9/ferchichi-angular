@@ -9,6 +9,7 @@ import { Component } from '@angular/core';
 export class UserItem {
   name: string;          
   constructor() {
-  this.name = 'Felipe'; 
+  this.name = 'Felipe';
+  console.log('creato', this.name); 
   }
 }
